@@ -1,0 +1,3 @@
+,Annual Return,Annual Volatility,Max Drawdown,Sharpe Ratio,Risk-free Rate (Annual),Annual Return Diff,Annual Volatility Diff,Max Drawdown Diff,Sharpe Ratio Diff,
+Baseline Strategy,0.072727591,0.179539335,-0.412052364,0.2998506,0.018892613,0,0,0,0,0
+Dynamic Strategy,0.065417832,0.178478584,-0.421972999,0.260676756,0.018892613,-0.007309759,-0.001060751,-0.009920635,-0.039173845,0
